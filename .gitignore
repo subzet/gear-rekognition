@@ -1,0 +1,69 @@
+# --- Python & General ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+.venv/
+.env
+.env.*
+!.env.example
+
+# --- IDE & OS ---
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# --- AI Models & Large Files ---
+models/
+*.pt
+*.pth
+*.onnx
+*.weights
+*.bin
+*.pkl
+
+# --- API Component ---
+api/venv/
+api/data/*.db
+api/data/*.db-shm
+api/data/*.db-wal
+api/storage/
+api/temp/
+api/logs/
+api/*.log
+
+# --- Frontend Component ---
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+frontend/*.local
+frontend/.env.development
+frontend/.env.production
+frontend/.env.staging
+
+# --- Data & Outputs ---
+test_images/
+test_gear_images/
+saved_index/
+fashion_index/
+output/
+crops/
+visualizations/
+*.jpg
+*.png
+*.jpeg
+!docs/**/*.jpg
+!docs/**/*.png
+!docs/**/*.jpeg
+
+# --- Distribution ---
+dist/
+build/
+*.egg-info/
+node_modules/

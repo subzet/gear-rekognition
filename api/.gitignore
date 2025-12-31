@@ -1,0 +1,77 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+*.cover
+.hypothesis/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+data/local.db
+
+# Logs
+*.log
+logs/
+
+# ML Models (large files)
+*.pt
+*.pth
+*.onnx
+*.h5
+*.pb
+
+# Data directories
+data/indexes/
+data/uploads/
+test_images/
+test_gear_images/
+
+# Build
+dist/
+build/
+*.egg-info/
+
+# Alembic
+# Keep versions/ but ignore generated files if needed
+# alembic/versions/*.py
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# mypy
+.mypy_cache/
+.dmypy.json
+
+# ruff
+.ruff_cache/
+
+# OS
+Thumbs.db
+.DS_Store

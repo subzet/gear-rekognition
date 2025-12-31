@@ -1,0 +1,59 @@
+# =============================================================================
+# LEGACY REQUIREMENTS FILE (for backwards compatibility)
+# =============================================================================
+# The canonical source of dependencies is pyproject.toml
+#
+# To regenerate from pyproject.toml: python scripts/generate_requirements.py
+# For new installations, prefer: pip install -e ".[dev]"
+# =============================================================================
+
+# Web Framework
+fastapi[all]==0.115.0
+uvicorn[standard]==0.32.0
+python-multipart==0.0.12
+
+# Database
+sqlalchemy[asyncio]==2.0.36
+alembic==1.14.0
+aiosqlite==0.20.0  # For local SQLite async support
+sqlalchemy-libsql>=0.1.0  # For Turso DB (libsql dialect)
+libsql>=0.0.1  # Core Turso client
+
+# Authentication & Security
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+pydantic[email]==2.10.2
+pydantic-settings==2.6.1
+
+# Redis (Upstash)
+redis[hiredis]==5.2.0
+
+# Object Storage (Backblaze B2)
+b2sdk==2.6.0
+boto3==1.35.0
+
+# Stripe
+stripe==11.2.0
+
+# ML/AI (from existing core)
+torch==2.5.1
+torchvision==0.20.1
+ultralytics==8.3.243  # YOLO
+transformers==4.47.1  # CLIP
+pillow==11.0.0
+opencv-python==4.10.0.84
+faiss-cpu==1.9.0
+numpy==1.26.4
+
+# Utilities
+python-dotenv==1.0.1
+httpx==0.28.1
+aiofiles==24.1.0
+
+# Development
+pytest==8.3.4
+pytest-asyncio==0.24.0
+pytest-cov==6.0.0
+black==24.10.0
+ruff==0.8.4
+mypy==1.13.0
